@@ -1,48 +1,37 @@
-# ✍️ Biography Word Counter — Easy CV BD | বায়োগ্রাফি ওয়ার্ড কাউন্টার
+# সিভি বায়ো ওয়ার্ড কাউন্টার — Biography Word Counter Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+CV summary, বায়ো বা cover letter লিখতে গিয়ে লেখা বেশি লম্বা হয়ে গেলে মূল পয়েন্টই চোখে পড়ে না। Easy CV BD-এর **biography word counter**-এ লেখা পেস্ট করলেই শব্দ, অক্ষর, বাক্য, প্যারাগ্রাফ ও পড়ার সময় সঙ্গে সঙ্গে দেখা যায় — বাংলা ও English দুই ভাষাতেই।
 
-**Count words and characters in your biography/bio** with the Easy CV BD tool — perfect for CV, application and social-media bio limits in Bangladesh.
+👉 **[শব্দ ও অক্ষর গুনুন](https://easycvbd.com/tools/biography-word-counter.php)**
 
-**Easy CV BD টুল দিয়ে বায়োগ্রাফি/বায়োর শব্দ ও অক্ষর গুনুন** — বাংলাদেশে CV, আবেদন ও সোশ্যাল মিডিয়া বায়োর লিমিটের জন্য উপযোগী।
+## যা যা গণনা হয়
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **শব্দসংখ্যা (words)** — মোট শব্দ
+- **অক্ষর (characters)** — স্পেসসহ এবং স্পেস ছাড়া, দুটোই
+- **বাক্য ও প্যারাগ্রাফ** — দাঁড়ি/পূর্ণচ্ছেদ অনুযায়ী বাক্য ও অনুচ্ছেদের সংখ্যা
+- **গড় শব্দ / বাক্য** — বাক্যের গড় দৈর্ঘ্য, লেখা সহজ কিনা বুঝতে সাহায্য করে
+- **পড়ার সময়** — প্রতি মিনিটে ২০০ শব্দ ধরে আনুমানিক সময়
 
-## 🔗 Links / লিংক
+## আদর্শ দৈর্ঘ্য কত?
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/biography-word-counter.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+- **CV summary / bio:** ৫০–১৫০ শব্দ
+- **Cover letter:** ২৫০–৪০০ শব্দ
+- **LinkedIn About:** ১০০–২০০ শব্দ
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে ব্যবহার করবেন
 
-| English | বাংলা |
-|---|---|
-| Word & character counting | শব্দ ও অক্ষর গণনা |
-| For CV, bio & applications | CV, বায়ো ও আবেদনের জন্য |
-| Instant result in browser | ব্রাউজারেই তাৎক্ষণিক ফলাফল |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. CV summary, বায়ো বা cover letter-এর লেখা পেস্ট করুন (বা উদাহরণ বাটনে নমুনা দেখুন)।
+2. শব্দ-অক্ষরের সংখ্যা ও দৈর্ঘ্যের বিশ্লেষণ দেখুন।
+3. লেখা ছোট-বড় করে আদর্শ সীমায় এনে CV-তে ব্যবহার করুন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. ✍️ Paste/type your biography. / বায়োগ্রাফি পেস্ট/টাইপ করুন।
-3. 🔢 Check word/character count and edit to fit. / শব্দ/অক্ষর সংখ্যা দেখে লিমিটে মেলান।
+**বাংলা লেখা গণনা হবে?**
+হ্যাঁ, বাংলা ও English দুই ভাষার লেখাই গণনা করা যায়।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**লেখা ঠিক হলে CV বানাব কোথায়?**
+[CV Maker](https://easycvbd.com/resume) ও [Cover Letter Maker](https://easycvbd.com/tools/cover-letter-maker.php) দিয়ে সরাসরি আবেদন সাজান।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`biography word counter` · `bio word count` · `character counter` · `বায়োগ্রাফি ওয়ার্ড কাউন্টার` · `শব্দ গণনা` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Bangla text? | বাংলা লেখা চলবে কি? | ✅ Yes, paste Bangla or English. / হ্যাঁ, বাংলা বা ইংরেজি পেস্ট করুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — word counter, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
